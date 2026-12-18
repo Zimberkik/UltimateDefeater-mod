@@ -1,0 +1,20 @@
+{
+  "ston": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "ultimatedefeater:ston",
+        "stream": false
+      }
+    ]
+  },
+  "meme_sound": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "ultimatedefeater:meme_sound",
+        "stream": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="ultimatedefeater"
+version="1.0"
+logoFile="defeater.png"
+displayName="Ultimate Defeater"
+description='''
+Combines the God Mode bypass and the Meme Expansion.
+Controls:
+[G] - Toggle God Mode (Defeater)
+[X] - Toggle Memes (Mute horrors & play sounds)
+[P] - Activate God Powers & Get Sword
+[K] - Clear All Effects
+'''
+
+[[dependencies.ultimatedefeater]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.ultimatedefeater]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
